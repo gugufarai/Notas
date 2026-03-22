@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <title>Notas</title>
+</head>
+<body>
+
+<header>
+    <div class="logo">NOTAS📝</div>
+    <nav>
+        <ul>
+            <li>
+                <a href="notas.html">
+                    <button id="btn-notas">Ver minhas notas</button>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="criar-notas">
+
+    <div class="notasnovas">CRIAR NOVA NOTA</div>
+
+    <input type="text" id="nome-nota" placeholder="NOME DA NOTA">
+    <input type="text" id="conteudo-da-nota" placeholder="NOTA">
+
+    <!-- Botões da importância -->
+    <div class="importancia">
+        Escolhe a importância da nota:
+        <div>
+            <button>URGENTE 🔴</button>
+            <button>IMPORTANTE 🟠</button>
+            <button>NORMAL 🟢</button>
+        </div>
+    </div>
+<!-- Botão para criar a nota -->
+<button id="adicionar">Adicionar Nota</button>
+</section>
+<footer class="footer-container">©️Todos os direitos reservados por <span class="gustavo"></span>GUSTAVO FIAÇA</footer>
+<script src="script.js"></script>
+</body>
+</html>

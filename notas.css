@@ -1,0 +1,46 @@
+/* Geral */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f3f4f6;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo */
+.Mynotaslogo {
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #1e40af;
+}
+
+/* Container de notas */
+.notas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Cada nota */
+.nota {
+    width: 220px;
+    min-height: 120px;
+    padding: 15px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.nota:hover {
+    transform: translateY(-5px);
+}
+
+/* Cores de importância */
+.nota[style*="red"] { background-color: #ef4444; }       /* URGENTE */
+.nota[style*="orange"] { background-color: #f59e0b; }    /* IMPORTANTE */
+.nota[style*="green"] { background-color: #10b981; }     /* NORMAL */
